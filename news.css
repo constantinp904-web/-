@@ -1,21 +1,22 @@
 .div1 {
-    height: 260px;
-    width: 400px;
+    height: auto;
+    width: 100%;
+    max-width: 400px;
     background-color: lightgrey;
-    position: absolute;
-    top: 100px;
+    padding: 16px 20px;
+    matgin: 0 auto;
     z-index: 1;
     border-radius: 20px;
     overflow-wrap: break-word;
     box-sizing: border-box;
 }
 
-.div1 {
+.weather-list {
+    font-size: 20px;
     margin: 0;
+    padding-left: 20px;
 }
 
-
 .li1 {
-    z-index: 2; 
-    position: relative;
+    margin-bottom: 6px;
     }
