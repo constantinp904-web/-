@@ -20,23 +20,3 @@
 .li1 {
     margin-bottom: 6px;
     }
-
-.img1 {
-    border-radius: 20px;
-    z-index: 2;
-}
-
-.div2 {
-    height: 500px;
-    width: auto;
-    max-width: 400px;
-    background-color: lightgrey;
-    border-radius: 20px;
-    z-index: 1;
-}
-
-.text1 {
-    z-index: 2;
-    position: absolute;
-    top: 1000px;
-}
